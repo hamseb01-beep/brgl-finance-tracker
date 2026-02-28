@@ -1,0 +1,5 @@
+{
+  "name": "Brgl Finance Tracker",
+  "description": "Mobile SMS reader and finance tracker for Zaad and E-Dahab transactions.",
+  "requestFramePermissions": []
+}
